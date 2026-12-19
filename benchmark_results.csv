@@ -1,0 +1,13 @@
+position,board,to_move,move,score,minimax_nodes,alphabeta_nodes,nodes_saved,nodes_saved_pct,alphabeta_pruned,minimax_ms,alphabeta_ms,speedup
+Empty board,         ,X,4,0,549946,7865,542081,98.57,3694,1392.305,22.505,61.87
+X on centre,    X    ,O,0,0,55505,2174,53331,96.08,972,139.231,6.149,22.64
+Centre vs corner,O   X    ,X,2,0,6812,1335,5477,80.4,424,17.102,3.696,4.63
+Two marks each,XO OX    ,X,8,9,190,44,146,76.84,23,0.491,0.132,3.73
+X can win now,XX OO    ,X,2,9,157,38,119,75.8,24,0.425,0.122,3.49
+O must block,XX  O    ,O,2,0,935,54,881,94.22,38,2.42,0.163,14.89
+X must block,OOX  X   ,X,8,9,146,38,108,73.97,22,0.358,0.108,3.32
+"Mid-game, 5 marks",XOXXO    ,O,7,9,38,20,18,47.37,4,0.106,0.062,1.72
+"Mid-game, 7 marks",XOXXOO  X,O,7,9,4,4,0,0.0,0,0.012,0.013,0.91
+Trap position,OX  XO   ,X,7,9,182,45,137,75.27,21,0.479,0.126,3.81
+"Late game, 8 marks",XOXXXOOO ,X,8,9,2,2,0,0.0,0,0.005,0.005,0.94
+TOTAL,,,,,613917,11619,602298,98.11,5222,1552.934,33.081,46.94
